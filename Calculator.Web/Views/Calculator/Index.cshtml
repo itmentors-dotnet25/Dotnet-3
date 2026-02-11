@@ -1,0 +1,33 @@
+﻿@{
+    Layout = "_LayoutEmpty";
+    ViewData["Title"] = "Калькулятор";
+}
+
+<form method="post" asp-action="Calculate">
+    <input style="width: 55px;padding: 10px 20px;font-size: 18px;" type="text" name="a" required />
+    
+    <select name="operation" style="height: 43px">
+        <option value="add"> + </option>
+        <option value="sub"> - </option>
+        <option value="mul"> * </option>
+        <option value="div"> / </option>
+        <option value="pow"> ^ </option>
+        <option value="sqrt"> sqrt </option>
+    </select>
+    
+    <input style="width: 55px;padding: 10px 20px;font-size: 18px;" type="text" name="b" required />
+    
+    <br><br>
+    
+    <button type="submit" style="padding: 10px 120px"> = </button>
+</form>
+
+@if (ViewBag.Result != null)
+{
+    <p><strong>Результат:</strong> @ViewBag.Result</p>
+}
+
+@if (ViewBag.Error != null)
+{
+    <p style="color:#ff2121">@ViewBag.Error</p>
+}
