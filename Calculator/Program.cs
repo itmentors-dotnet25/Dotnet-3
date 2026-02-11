@@ -1,4 +1,4 @@
-﻿// В Program.cs настройте:
+﻿//   В Program.cs настройте:
 // - ConfigurationBuilder для чтения appsettings.json
 // - Serilog для логирования
 // - DI контейнер для регистрации ICalculatorService

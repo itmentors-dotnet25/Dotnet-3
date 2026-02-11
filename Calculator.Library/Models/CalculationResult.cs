@@ -1,6 +1,7 @@
-namespace Calculator.Library.Models;
-
-public class CalculationResult
+namespace Calculator.Library.Models
 {
-    // - CalculationResult (результат вычисления с свойством double Value)
+    public class CalculationResult
+    {
+        public double Value { get; set; }
+    }
 }
