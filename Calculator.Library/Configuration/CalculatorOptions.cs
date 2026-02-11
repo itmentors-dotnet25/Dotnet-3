@@ -1,6 +1,9 @@
-namespace Calculator.Library.Configuration;
-
-public class CalculatorOptions
+namespace Calculator.Library.Configuration
 {
-    // конфигурационный класс: CalculatorOptions (MaxValue: double, Precision: int, AllowNegativeResults: bool)
+    public class CalculatorOptions
+    {
+        public double MaxValue { get; set; }
+        public int Precision { get; set; }
+        public bool AllowNegativeResults { get; set; }
+    }
 }

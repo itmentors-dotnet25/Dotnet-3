@@ -1,6 +1,19 @@
-namespace Calculator.Library.Exceptions;
+using System;
 
-public class CalculationException
+namespace Calculator.Library.Exceptions
 {
-    // кастомное исключение
+    public class CalculationException : Exception
+    {
+        public CalculationException()
+        {
+        }
+
+        public CalculationException(string message) : base(message)
+        {
+        }
+
+        public CalculationException(string message, Exception innerException) : base(message, innerException)
+        {
+        }
+    }
 }
